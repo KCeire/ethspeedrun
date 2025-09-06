@@ -1,6 +1,5 @@
 import { HardhatRuntimeEnvironment } from "hardhat/types";
 import { DeployFunction } from "hardhat-deploy/types";
-import { Contract } from "ethers";
 
 /**
  * Deploys a contract named "YourCollectible" using the deployer account and
@@ -33,7 +32,8 @@ const deployYourCollectible: DeployFunction = async function (hre: HardhatRuntim
   });
 
   // Get the deployed contract to interact with it after deploying.
-  const yourCollectible = await hre.ethers.getContract<Contract>("YourCollectible", deployer);
+  // const yourCollectible = await hre.ethers.getContract<Contract>("YourCollectible", deployer);
+  console.log("YourCollectible deployed successfully");
 };
 
 export default deployYourCollectible;
